@@ -1,0 +1,40 @@
+configurar git usuario
+git config --global user.name  "nombre usuario"
+
+Configurar git email
+git config --global user.email "correo@hotmail.com"
+
+Inicializa git en la carpeta
+git init
+
+Me define el esatdo de los archivos y carpetas de la carpeta
+git status
+
+subo los archivos al stage area o area de pruebas
+git add .
+
+hago mi primer punto de version en la linea master
+git commit -m "El primer commit del sitio web"
+
+git me muestar cuanatos commit he hecho y en que linea de la versión estoy
+git log
+
+segundo cambio y hago el commit
+
+git commit -m "El segundo commit actualice los titulos"
+
+
+Ahora quiero volver a mi primer commit 
+git checkout 71902bce0e30630fc25a90f3e3c6b7d3547c1eb0
+
+Visualiza las ramas que tiene mi proyecto
+git branch
+
+Si se quiere volver a la linea principal se escribe
+git switch master
+
+crear rama
+git branch [nombre]
+
+cambiar rama
+git checkout [nombre de la rama]
